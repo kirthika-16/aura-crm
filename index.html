@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraCRM - Next-Gen CRM Platform</title>
+  <link rel="stylesheet" href="index.css">
+  <!-- Load Chart.js CDN with absolute safety fallback inside JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+<body>
+
+  <!-- App Main Layout Container -->
+  <div id="app-layout">
+    <!-- View container where pages will render dynamically -->
+    <div id="view-container" style="width: 100%;">
+      <!-- Renders Login or App views with sidebars here -->
+    </div>
+  </div>
+
+  <!-- Global Modal Dialog (Reusable) -->
+  <div id="global-modal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Modal Title</h3>
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+      </div>
+      <div id="modal-body">
+        <!-- Form or detail view goes here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification system container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- Application routing & data engine -->
+  <script src="app.js" defer></script>
+</body>
+</html>
